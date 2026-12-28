@@ -1,10 +1,9 @@
 # Hi, I am Md Eahasan Asif Tamim
 
-Business & Economic Analyst | MSc Global Business, Kangwon National University
+Economics Graduate | Incoming MSc Global Business Student, Kangwon National University
 
-- 💼 Business & Economic Analyst at Perfect Engineering, Bangladesh (since June 2024)
 - 🎓 MSc Global Business, Department of Global Convergence — Kangwon National University, South Korea (Spring 2027)
-- 📚 BSS & MSS in Economics — University of Dhaka
+- 📚 BSS in Economics — University of Dhaka
 - 📈 Documenting my learning journey here — international business, global trade & data analysis projects
 - 🎯 Goal: Build a career in international business and grow into a senior strategic role
 
@@ -15,4 +14,4 @@ Business & Economic Analyst | MSc Global Business, Kangwon National University
 
 ## About me
 
-Economics graduate turned analyst. I work with business and economic data, and I am preparing for a career in international business — combining analytical thinking with practical, portfolio-ready projects.
+Economics graduate preparing for a master's in Global Business at Kangwon National University — combining analytical thinking with practical, portfolio-ready projects in international business and data analysis.
